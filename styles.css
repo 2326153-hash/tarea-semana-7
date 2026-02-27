@@ -1,0 +1,620 @@
+*/* ESTILOS GENERALES */
+
+{
+  margin: 0;
+  box-sizing: border-box;
+  /* border: 1px solid red; */
+}
+body {
+  font-family: "Nunito", sans-serif;
+
+background-image: url(image-hero-desktop.jpg);
+  background-repeat: no-repeat;
+  background-size:contain;
+  /* background-position: top; */
+}
+
+.hidden {
+  display: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #E58411;
+  border-bottom: 3px solid #E58411;
+}
+
+/* CLASES DE AYUDA */
+.wrapper {
+  margin: 0 auto;
+  width: min(100% - 64px, 1440px);
+}
+
+.header {
+  /* border: 1px solid red; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 32px;
+ 
+}
+
+.header-navegacion {
+  display: flex;
+  gap: 16px;
+  font-weight: 600;
+}
+
+.header-menu {
+  display: none;
+}
+
+.menu .cerrar-menu {
+  display: inline;
+  cursor: pointer;
+}
+
+/* PORTADA */
+.portada {
+  height: 1024px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+
+margin-top:16px;
+  }
+
+.portada h1 {
+    font-size: 81px;
+    font-weight: 700;
+    text-align: center;
+  }
+
+.portada p {
+  color: #E58411;
+  font-size: 24px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.portada p span {
+  display: block;
+}
+
+.portada p strong {
+  border-bottom: 3px solid #E58411;
+  /* text-decoration: underline; */
+}
+
+/* BÚSQUEDA */
+.busqueda {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+width: 100%;
+  max-width: 343px;
+  padding: 8px;
+
+border: 2px solid #E58411;
+  background-color: #f3efe9;
+  border-radius: 999px;
+}
+
+.busqueda input[type=text] {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 8px 24px;
+  outline: none;
+}
+
+.busqueda button {
+  background-color: #E58411;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.busqueda input[type=text]::placeholder {
+  color: #8D8D8D
+}
+
+/* EXPERIENCIAS */
+.experiencias {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 96px;
+  padding: 64px 0;
+ 
+}
+
+.experiencias img {
+  /* filter: drop-shadow(offsetX offsetY blur color) /
+  / filter: drop-shadow(0 0 16px #E58411AA) */
+  transition: filter 300ms;
+}
+
+.experiencias img:hover {
+  filter: drop-shadow(0 0 16px #E58411AA)
+
+}
+
+.experiencias-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+max-width: 574px;
+}
+
+.experiencias-contenido h3 {
+  text-transform: uppercase;
+  font-size: 16px;
+  color: #E58411;
+}
+
+.experiencias-contenido h2 {
+  font-size: 54px;
+  font-weight: 700; /*bold*/
+}
+
+.experiencias-contenido p {
+  font-size: 16px;
+  font-weight: 600; /*medium*/
+}
+
+.experiencias-contenido a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+width: fit-content;
+
+font-size: 14px;
+  font-weight: 700;
+  color: #E58411;
+}
+        /* --- SECCIÓN 1: POR QUÉ ELEGIRNOS --- */
+        .features-section {
+            padding: 80px 10%;
+            background-color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        .features-title {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .features-title h2 {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            font-weight: 700;
+        }
+
+        .features-grid {
+            flex: 3;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-left: 50px;
+        }
+
+        .feature-item h3 {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .feature-item p {
+            font-size: 0.85rem;
+            line-height: 1.6;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .read-more {
+            font-size: 0.8rem;
+            color: #E5A55D; /* Color naranja del diseño */
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .read-more:hover {
+            text-decoration: underline;
+        }
+
+        /* --- SECCIÓN 2: PRODUCTOS MÁS VENDIDOS --- */
+        .products-section {
+            background-color: #FAFAFA; /* Gris muy claro de fondo */
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .products-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            font-weight: 700;
+        }
+
+        .products-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        /* Tarjeta de Producto */
+        .product-card {
+            background: white;   
+            border-radius: 20px;
+            width: 300px;
+            padding: 20px;
+            text-align: left;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .image-container {
+            height: 220px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #F0F0F0; /* Fondo gris para la imagen */
+            border-radius: 15px;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            mix-blend-mode: multiply; /* Ayuda a que la imagen se integre si tiene fondo blanco */
+        }
+
+        .category {
+            font-size: 0.75rem;
+            color: #999;
+            margin-bottom: 5px;
+        }
+
+        .product-name {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #E5A55D; /* Naranja/Dorado */
+            margin-bottom: 5px;
+        }
+
+        .stars {
+            color: #E5A55D;
+            font-size: 0.8rem;
+            margin-bottom: 20px;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .price {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .add-btn {
+            background-color: #000;
+            color: #fff;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .add-btn:hover {
+            background-color: #333;
+        }
+
+        .view-more-container {
+            margin-top: 50px;
+        }
+
+        .view-more-link {
+            color: #E5A55D;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+       
+/* EXPERIENCIAS */
+.experiencias {
+  display: flex;
+  align-items: center;
+  gap: 96px;
+  padding: 64px 0;
+ 
+}
+
+.experiencias-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  max-width: 574px;
+}
+
+.experiencias-contenido h3 {
+  text-transform: uppercase;
+  font-size: 16px;
+  color: #E58411;
+}
+
+.experiencias-contenido h2 {
+  font-size: 54px;
+  font-weight: 700; /*bold*/
+}
+
+.experiencias-contenido p {
+  font-size: 16px;
+  font-weight: 600; /*medium*/
+}
+
+.experiencias-contenido a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  width: fit-content;
+
+  font-size: 14px;
+  font-weight: 700;
+  color: #E58411;
+}
+
+/*FOOTER */
+.footer {
+  background-color: #f7f7f7;
+}
+
+.footer-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 24px;
+}
+
+.footer-contenido span {
+  font-weight: 500;  
+}
+
+.footer-contenido nav {
+   display: flex;
+   gap: 32px; 
+}
+
+.footer-contenido .redes-sociales {
+  display: flex;
+  gap: 16px;  
+}
+
+@media (max-width: 992px) {
+  .portada {
+    height: 555px;
+  }
+
+  .portada h1 {
+    font-size: 36px;
+  }
+
+  .portada p {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    background-image: url(./imagenes/image-hero-mobile.png);
+  }
+  
+  /* TODO 2° Con este display none estoy ocultando la navegación en movile */
+  .header-navegacion {
+    display: none;
+  }
+
+.header-iconos {
+  display: flex;
+  gap: 16px;
+}
+  
+.header-menu {
+  display: inline;
+}
+
+/* TODO 8° agrego estas propiedades para que se vea la imagen de la X y le agregamos el cursor pointer */
+.menu .cerrar-menu {
+  display: inline;
+  cursor: pointer;
+}
+
+
+.portada {
+  height: 755px;
+}
+
+.portada h1 {
+  font-size: 36px;
+}
+
+.portada p {
+  font-size: 24px;
+}
+
+  .experiencias {
+  flex-direction: column;
+ }
+
+.footer-contenido {
+  flex-direction: column-reverse;
+  gap: 32px;
+  padding: 64px 0 32px 0;
+}
+
+} 
+
+/* Estilos Generales */
+    body {
+      font-family: 'Arial', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background-color: #ffffff;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      max-width: 1050px;
+      width: 100%;
+      padding: 40px;
+      gap: 60px;
+    }
+
+    /* Sección del Carrusel (Izquierda) */
+    .slider-section {
+      position: relative;
+      flex: 1;
+      max-width: 450px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .slider-section img {
+      width: 100%;
+      height: 550px; /* Altura fija para mantener consistencia */
+      object-fit: cover; /* Asegura que la imagen llene el espacio sin deformarse */
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      border-radius: 4px;
+      transition: opacity 0.3s ease-in-out;
+    }
+
+    /* Botones de Flechas */
+    .nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: #ffe600; /* Color amarillo de tu dibujo */
+      color: #000;
+      border: none;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      font-size: 24px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: transform 0.2s, background-color 0.2s;
+      z-index: 10;
+    }
+
+    .nav-btn:hover {
+      background-color: #ffd700;
+      transform: translateY(-50%) scale(1.1);
+    }
+
+    .prev { left: -22px; }
+    .next { right: -22px; }
+
+    /* Sección de Texto (Derecha) */
+    .text-section {
+      flex: 1;
+    }
+
+    .category {
+      color: #df8421; /* Naranja */
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+      display: block;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+      color: #000000;
+      margin: 0 0 25px 0;
+      line-height: 1.1;
+      letter-spacing: -1px;
+    }
+
+    p {
+      color: #000000;
+      font-size: 1.05rem;
+      line-height: 1.5;
+      font-weight: 700;
+      margin-bottom: 30px;
+      max-width: 95%;
+    }
+
+    .more-info {
+      color: #df8421;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: opacity 0.2s;
+    }
+
+    .more-info:hover {
+      opacity: 0.8;
+    }
+
+    /* Responsivo para móviles */
+    @media (max-width: 850px) {
+      .container {
+        flex-direction: column;
+        padding: 20px;
+        gap: 30px;
+      }
+      .prev { left: 10px; }
+      .next { right: 10px; }
+      h1 { font-size: 2.5rem; }
+      .slider-section img { height: 400px; }
+    }
